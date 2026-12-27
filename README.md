@@ -6,7 +6,7 @@
 
 [![Play Tiny Tarmac: Kerb Appeal](play-the-game.svg)](https://tiny-tarmac-kerb-appeal.games.trovster.com)
 <br>
-[Find out more](https://games.trovster.com/tiny-tarmac-kerb-appeal/)
+[Find out more](https://tiny-tarmac.trovster.com/tiny-tarmac-kerb-appeal/)
 
 The council has shut the city for the afternoon. Six sports cars, no buses, and red and white kerbs on every corner. Put two wheels on a kerb and it fills your boost, so the tidy way round is not the quick one.
 

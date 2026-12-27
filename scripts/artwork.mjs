@@ -93,7 +93,7 @@ const capture = async (file, format, width, height, logo, view) => {
   })()`)
   await sleep(300); await shot(file, format, 88)
 }
-await capture(join(ROOT, 'brand/artwork.webp'), 'webp', 2400, 1200, false, { aside: -0.06, lower: 0, yaw: 2.75, away: 27 })
+await capture(join(ROOT, 'brand/artwork.webp'), 'webp', 2400, 1200, false, { aside: 0.25, lower: 1.5, yaw: 2.75, away: 33 })
 await capture('img/og-image.jpg', 'jpeg', 1200, 630, true, { aside: 0.23, lower: 1, yaw: 2.75, away: 29 })
 await server.close(); ws.close()
 done()
