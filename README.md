@@ -10,7 +10,7 @@
 
 The council has shut the city for the afternoon. Six sports cars, no buses, and red and white kerbs on every corner. Put two wheels on a kerb and it fills your boost, so the tidy way round is not the quick one.
 
-The first of the Tiny Tarmac **Flat Out** games: racing games, set in the same small world as [Tiny Tarmac](https://github.com/trovster/tiny-tarmac), with no parcels and no red truck.
+The first of the Tiny Tarmac **Flat Out** games: racing games, set in the same small world as [Tiny Tarmac](https://games.trovster.com/tiny-tarmac/), with no parcels and no red truck.
 
 ## How to play
 
