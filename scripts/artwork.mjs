@@ -53,7 +53,7 @@ const face = `@font-face{font-family:Barlow;font-weight:900;font-style:italic;sr
 
 // 1. Icons: a car with two wheels on the kerb, and the flag, on the brand background, square and full-bleed (iOS and Android apply their own corner masks).
 for (const [file, size, fill] of [['favicon-32', 32, 1], ['apple-touch-icon', 180, 0.86], ['icon-192', 192, 0.86], ['icon-512', 512, 0.86]]) {
-  await page(`<body style="margin:0;background:${BG};display:grid;place-items:center;height:100vh"><svg style="width:${fill * 100}%" viewBox="-34 4 320 232">${ICON}</svg>`, size, size)
+  await page(`<body style="margin:0;background:${BG};display:grid;place-items:center;height:100vh"><svg style="width:${fill * 100}%" viewBox="-34 -38 320 270">${ICON}</svg>`, size, size)
   await shot(`ui/${file}.png`)
 }
 // 2. Logo: the title lockup, on its own and transparent.

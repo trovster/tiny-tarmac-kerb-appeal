@@ -22,8 +22,8 @@ const CAR = `<g stroke="#1d1e23" stroke-width="8" stroke-linejoin="round">
   </g>`
 const OUTLINE = `<path d="${BODY}"/><path d="${WING}"/><circle cx="56" cy="156" r="29"/><circle cx="206" cy="156" r="29"/>`
 export const ICON = `
-  <g fill="#fff" stroke="#fff" stroke-width="26" stroke-linejoin="round"><path d="M-6 184h272v26H-6z"/>${OUTLINE}<path transform="translate(128 -6) scale(1.02)" d="${cloth(0, 1, 0, 1)}"/><path d="M112 37L97 137" stroke-linecap="round"/></g>
-  <g transform="translate(128 -6) scale(1.02)">${FLAG.replaceAll(POLE, 'M-31 140L-16 42')}</g>
+  <g fill="#fff" stroke="#fff" stroke-width="26" stroke-linejoin="round"><path d="M-6 184h272v26H-6zM112 60h50v50h-50z"/>${OUTLINE}<path transform="translate(128 -52) scale(1.02)" d="${cloth(0, 1, 0, 1)}"/><path d="M112 -9L92 119" stroke-linecap="round"/></g>
+  <g transform="translate(128 -52) scale(1.02)">${FLAG}</g>
   <g stroke="#1d1e23" stroke-width="8" stroke-linejoin="round">
     <path fill="#fff" d="M-6 184h272v26H-6z"/><path fill="#d8352c" stroke="none" d="M2 188h42v18H2zM88 188h42v18H88zM174 188h42v18h-42z"/><path fill="none" d="M-6 184h272v26H-6z"/>
   </g>
